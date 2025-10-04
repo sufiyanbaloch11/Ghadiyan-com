@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghadiyan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    /* Navbar */
+    ul {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1% 5%;
+      flex-wrap: wrap;
+    }
+
+    ul img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .log h1 {
+      font-size: 1.5rem;
+      font-weight: bold;
+      line-height: 1.2;
+    }
+
+    .log h5 {
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 5px;
+    }
+
+    .log {
+      display: flex;
+      flex-direction: column;
+      margin-right: auto;
+      margin-left: 10px;
+    }
+
+    ul li {
+      list-style: none;
+      margin-left: 20px;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    ul li:hover {
+      color: rgb(83, 0, 236);
+      transition: 0.3s;
+    }
+
+    /* Hero Section */
+    .vot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5% 8%;
+      flex-wrap: wrap;
+    }
+
+    .out {
+      flex: 1 1 400px;
+      margin-bottom: 20px;
+    }
+
+    #cid {
+      font-size: 3rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      line-height: 1.2;
+    }
+
+    #spann {
+      display: block;
+    }
+
+    .inn {
+      margin-top: 20px;
+      font-size: 1rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+      line-height: 1.5;
+    }
+
+    #ship, #clip {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 9px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    #ship {
+      background: linear-gradient(to right, #6db3f2, #1e69de);
+      color: white;
+      margin-right: 10px;
+    }
+
+    #ship:hover {
+      background: linear-gradient(to right, #1e69de, #6db3f2);
+    }
+
+    #clip {
+      background: #181818;
+      color: white;
+    }
+
+    #clip:hover {
+      background: #1e69de;
+    }
+
+    .exe {
+      flex: 1 1 400px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .exe img {
+      width: 100%;
+      max-width: 400px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      ul {
+        justify-content: center;
+      }
+
+      .log {
+        margin: 10px 0;
+        text-align: center;
+      }
+
+      ul li {
+        margin: 10px;
+      }
+
+      #cid {
+        font-size: 2.2rem;
+        text-align: center;
+      }
+
+      .inn {
+        text-align: center;
+      }
+
+      .out {
+        text-align: center;
+      }
+
+      .exe {
+        margin-top: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #cid {
+        font-size: 1.8rem;
+      }
+
+      .inn {
+        font-size: 0.9rem;
+      }
+
+      #ship, #clip {
+        width: 100%;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="vid">
+    <ul>
+      <img src="./WhatsApp_Image_2025-08-21_at_10.16.37_AM__1_-removebg-preview.png" alt="logo">
+      <div class="log">
+        <h1>GHADIYAN</h1>
+        <h5>Smartwatches</h5>
+      </div>
+      <li>Home</li>
+      <li>Shop</li>
+      <li>Contact</li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="vot">
+    <div class="out">
+      <div id="cid">Smartwatches <span id="spann">That Define </span>Time</div>
+      <div class="inn">Modern, Stylish & Affordable - <br>Only at Ghadiyan.com</div>
+      <button id="ship">Shop Items</button>
+      <button id="clip">See more</button>
+    </div>
+    <div class="exe">
+      <img src="./WhatsApp_Image_2025-08-22_at_3.47.35_AM-removebg-preview.png" alt="watch">
+    </div>
+  </div>
+</body>
+</html>

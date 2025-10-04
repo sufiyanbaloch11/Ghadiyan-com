@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ghadiyan</title>
+  <style>
+    *{margin:0;box-sizing:border-box;}
+
+    body{
+      font-family: system-ui, sans-serif;
+      line-height:1.5;
+    }
+
+    /* --- NAVBAR --- */
+    ul{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:1rem clamp(1rem,5vw,4rem);
+      gap:1rem;
+      list-style:none;
+    }
+    ul img{
+      width:clamp(60px,10vw,100px);
+      height:auto;
+      border-radius:50%;
+    }
+    .log h1{
+      font-size:clamp(1.5rem,4vw,2.5rem);
+    }
+    .log h5{
+      font-size:clamp(0.7rem,1.5vw,1rem);
+      letter-spacing:4px;
+      font-weight:500;
+    }
+    ul li{
+      cursor:pointer;
+      font-size:clamp(0.9rem,1.5vw,1.1rem);
+    }
+    ul li:hover{color:rgb(80,80,80);}
+
+    /* --- HERO --- */
+    .vot{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+      align-items:center;
+      gap:2rem;
+      padding:clamp(1rem,5vw,4rem);
+      position:relative;
+    }
+    #imt{
+      position:absolute;
+      inset:0;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      opacity:0.6;
+      z-index:-1;
+    }
+    #cid{
+      font-size:clamp(2rem,6vw,4rem);
+      font-weight:bold;
+      line-height:1.2;
+    }
+    .inn{
+      margin-top:1rem;
+      font-size:clamp(1rem,2vw,1.25rem);
+      letter-spacing:1px;
+    }
+    #ship,#clip{
+      margin-top:1.5rem;
+      padding:0.75rem 1.2rem;
+      border:none;
+      border-radius:10px;
+      cursor:pointer;
+      font-size:clamp(0.9rem,1vw,1rem);
+    }
+    #ship{background:rgb(0, 0, 0);}
+    #ship:hover{background:rgb(192, 192, 192);color:rgb(0, 0, 0);}
+    #clip{background:black;color:white;}
+    #clip:hover{background:rgb(185, 185, 185);color:black;}
+
+    .exe img{
+      width:100%;
+      height:auto;
+      object-fit:contain;
+    }
+
+    /* --- ITEMS SECTION --- */
+    .items-container{
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap:1.5rem;
+      padding:clamp(1rem,5vw,4rem);
+    }
+    .item1,.item2,.item3{
+      border:1px solid #ccc;
+      border-radius:10px;
+      padding:1rem;
+      background:#f9f9f9;
+      text-align:center;
+      transition:transform 0.3s,box-shadow 0.3s;
+    }
+    .item1:hover,.item2:hover,.item3:hover{
+      transform:scale(1.05);
+      box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    }
+    .items-container img{
+      width:100%;
+      height:auto;
+      border-radius:8px;
+    }
+    .items-container h3{
+      margin-top:0.5rem;
+      font-family:'Franklin Gothic Medium',Arial,sans-serif;
+    }
+    .items-container p{
+      font-family:Arial,sans-serif;
+      font-weight:lighter;
+      margin:0.5rem 0;
+    }
+    button{
+      margin-top:0.5rem;
+      padding:0.5rem 1rem;
+      border:none;
+      border-radius:7px;
+      background:black;
+      color:white;
+      cursor:pointer;
+    }
+    button:hover{background:#818181;}
+  </style>
+</head>
+<body>
+  <div class="vid">
+    <ul>
+      <img src="./WhatsApp_Image_2025-08-21_at_10.16.37_AM__1_-removebg-preview.png" alt="log">
+      <div class="log"><h1>GHADIYAN</h1><h5>Smartwatches</h5></div>
+      <li>Home</li>
+      <li>Shop</li>
+      <li>Contact</li>
+    </ul>
+
+    <div class="vot">
+      <img id="imt" src="./bg image.png" alt="">
+      <div>
+        <div id="cid">Smartwatches <span id="spann">That Define</span> Time</div>
+        <div class="inn">Modern, Stylish & Affordable – Only at Ghadiyan.com</div>
+        <button id="ship">Shop Items</button>
+        <button id="clip">See more</button>
+      </div>
+      <div class="exe">
+        <img src="./WhatsApp_Image_2025-08-22_at_3.47.35_AM-removebg-preview.png" alt="">
+      </div>
+    </div>
+
+    <div class="items-container">
+      <div class="item1">
+        <img src="./t30 ultra.png" alt="Smartwatch 1">
+        <h3>T30 Ultra Smartwatch</h3>
+        <p>Price: PKR 2,200</p>
+        <button>Shop Now</button>
+      </div>
+      <div class="item2">
+        <img src="./active 2 round smartwatch.png" alt="Smartwatch 2">
+        <h3>Active 2 Smartwatch</h3>
+        <p>Price: PKR 3,000</p>
+        <button>Shop Now</button>
+      </div>
+      <div class="item3">
+        <img src="./z55.png" alt="Smartwatch 3">
+        <h3>Z55 Smartwatch Pro</h3>
+        <p>Price: PKR 2,800</p>
+        <button>Shop Now</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
